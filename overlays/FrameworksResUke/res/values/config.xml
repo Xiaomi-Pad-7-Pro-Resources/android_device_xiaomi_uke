@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- Fade to black before the O82 panel blanks its backlight. -->
+    <bool name="config_animateScreenLights">true</bool>
+</resources>
