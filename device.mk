@@ -15,6 +15,11 @@ PRODUCT_PACKAGES += \
     FrameworksResUke \
     SettingsProviderResUke
 
+# Only for ROMs with separate scheduled charging and compatible limit ranges.
+ifeq ($(TARGET_UKE_CHARGING_LIMIT),true)
+PRODUCT_PACKAGES += vendor.lineage.health-service.uke
+endif
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)

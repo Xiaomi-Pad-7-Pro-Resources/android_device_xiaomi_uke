@@ -42,3 +42,7 @@ TARGET_KERNEL_SOURCE := $(KERNEL_PATH)/kernel-headers
 
 # Inherit the proprietary files
 include vendor/xiaomi/uke/BoardConfigVendor.mk
+
+ifeq ($(TARGET_UKE_CHARGING_LIMIT),true)
+BOARD_VENDOR_SEPOLICY_DIRS += device/xiaomi/uke/sepolicy/vendor
+endif
