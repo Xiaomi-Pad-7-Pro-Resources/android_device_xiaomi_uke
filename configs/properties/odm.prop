@@ -3,3 +3,5 @@ bluetooth.device.default_name=Xiaomi Pad 7
 
 # USB
 vendor.usb.product_string=Xiaomi Pad 7
+
+import /odm/etc/${ro.boot.product.hardware.sku}_names.prop
